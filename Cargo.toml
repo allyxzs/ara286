@@ -1,0 +1,8 @@
+[package]
+name = "ara286"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 286 · Crises & Solidariedade — ajuda rápida e organizada, local e privado"
+license = "MIT"
+
+[dependencies]
