@@ -1,0 +1,38 @@
+{
+  "pedidos": [
+    {
+      "id": "P1",
+      "tipo": "agua",
+      "urgencia": 5,
+      "pessoas": 12,
+      "quantidade": 24,
+      "bairro": "Vila Rio (fictício)",
+      "descricao": "famílias sem água potável"
+    },
+    {
+      "id": "P2",
+      "tipo": "alimento",
+      "urgencia": 4,
+      "pessoas": 8,
+      "quantidade": 16,
+      "bairro": "Alto da Serra (fictício)",
+      "descricao": "cestas básicas"
+    }
+  ],
+  "ofertas": [
+    {
+      "id": "O1",
+      "tipo": "agua",
+      "quantidade": 30,
+      "bairro": "Centro (fictício)",
+      "voluntario": "Equipe Azul (fictícia)"
+    },
+    {
+      "id": "O2",
+      "tipo": "alimento",
+      "quantidade": 10,
+      "bairro": "Alto da Serra (fictício)",
+      "voluntario": "Cozinha Solidária (fictícia)"
+    }
+  ]
+}
